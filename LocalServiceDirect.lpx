@@ -1,8 +1,8 @@
 #!name=Local Service Direct
-#!desc=macOS 常用服务直连规则：Apple、微信与腾讯、远程控制、旅行服务。保留原分流范围，不包含个人服务器、节点地址或凭据。
+#!desc=iPhone、iPad 和 Mac 常用服务直连规则：Apple、微信与腾讯、远程控制、旅行服务。保留原分流范围，不包含个人服务器、节点地址或凭据。
 #!author=Giu-zhao
 #!homepage=https://github.com/Giu-zhao/Loon_plugin
-#!system=macOS
+#!system=iOS,iPadOS,macOS
 #!tag=Routing,DIRECT
 #!type=normal
 

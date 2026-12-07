@@ -1,0 +1,28 @@
+# Public travel, remote support and messaging rules not covered by other subscriptions.
+# Bind to DIRECT. Apple rules are in AppleDirect.lsr.
+PROCESS-NAME,trip
+PROCESS-NAME,fantopia
+DOMAIN-SUFFIX,trip.com
+DOMAIN-SUFFIX,fantopia.io
+DOMAIN-SUFFIX,fantopia.co
+PROCESS-NAME,wechat
+PROCESS-NAME,wechatappex
+DOMAIN-SUFFIX,wechatapp.com
+DOMAIN-SUFFIX,wechatpay.com
+DOMAIN-SUFFIX,tencentcos.com
+DOMAIN-SUFFIX,tencentcos.cn
+DOMAIN-KEYWORD,weixin
+DOMAIN-KEYWORD,wechat
+DOMAIN-KEYWORD,oray
+DOMAIN-KEYWORD,sunlogin
+DOMAIN-KEYWORD,xiangrikui
+PROCESS-NAME,todesk
+PROCESS-NAME,todesk_service
+PROCESS-NAME,todesk_session
+PROCESS-NAME,todesk_session_proxy
+PROCESS-NAME,todesk_xpchelper
+PROCESS-NAME,todesk_screenwall_helper
+PROCESS-NAME,zagent
+DOMAIN-KEYWORD,todesk
+DOMAIN-SUFFIX,todesk.com
+DOMAIN-SUFFIX,todesk.cn

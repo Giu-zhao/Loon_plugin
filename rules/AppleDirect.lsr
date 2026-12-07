@@ -1,5 +1,10 @@
-# Apple services: bind this subscription to DIRECT.
-# Keep the separate Apple TV playback subscription before this file.
+# Apple Direct for Loon. Assign DIRECT; keep Apple TV playback ahead of this subscription.
+# Apple service hosts: https://support.apple.com/en-us/101555
+# Adapted from Sukka's rulesets (https://github.com/SukkaW/Surge), AGPL-3.0-only.
+# Source: https://ruleset.skk.moe/List/non_ip/apple_services.conf
+# Source: https://ruleset.skk.moe/List/non_ip/apple_cn.conf
+# Source: https://ruleset.skk.moe/List/domainset/apple_cdn.conf
+# Build: build_apple_direct.py ; license: LICENSE-APPLE-DIRECT.txt
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.com.cn
 DOMAIN-SUFFIX,apple.co
@@ -17,3 +22,56 @@ DOMAIN-SUFFIX,cdn-apple.com
 DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,mzstatic.com
+PROCESS-NAME,app store
+PROCESS-NAME,appstoreagent
+PROCESS-NAME,appstored
+PROCESS-NAME,storedownloadd
+PROCESS-NAME,softwareupdated
+DOMAIN-SUFFIX,organicfruitapps.com
+DOMAIN-SUFFIX,push-apple.com.akadns.net
+PROCESS-NAME,com.apple.geod
+PROCESS-NAME,mapspushd
+PROCESS-NAME,com.apple.Maps
+PROCESS-NAME,apsd
+PROCESS-NAME,fmfd
+PROCESS-NAME,findmydevice-user-agent
+PROCESS-NAME,CoreLocationAgent
+PROCESS-NAME,WeatherWidget
+IP-CIDR,17.0.0.0/8,no-resolve
+DOMAIN,api.smoot.apple.cn
+DOMAIN-SUFFIX,cds.apple.com.akadns.net
+DOMAIN-SUFFIX,itunes-apple.com.akadns.net
+DOMAIN-SUFFIX,store.apple.com.edgekey.net
+DOMAIN-SUFFIX,swdist.apple.com.akadns.net
+DOMAIN-SUFFIX,mesu-cdn.apple.com.akadns.net
+DOMAIN-SUFFIX,clientflow.apple.com.akadns.net
+DOMAIN-SUFFIX,mesu-china.apple.com.akadns.net
+DOMAIN-SUFFIX,swscan-cdn.apple.com.akadns.net
+DOMAIN-SUFFIX,adcdownload.apple.com.akadns.net
+DOMAIN-SUFFIX,gspe19-cn.ls-apple.com.akadns.net
+DOMAIN-SUFFIX,oscdn.origin-apple.com.akadns.net
+DOMAIN-SUFFIX,valid.origin-apple.com.akadns.net
+DOMAIN-SUFFIX,weather-data.apple.com.akadns.net
+DOMAIN-SUFFIX,configuration.apple.com.akadns.net
+DOMAIN-SUFFIX,dd-cdn.origin-apple.com.akadns.net
+DOMAIN-SUFFIX,swcatalog-cdn.apple.com.akadns.net
+DOMAIN-SUFFIX,cl1-cdn.origin-apple.com.akadns.net
+DOMAIN-SUFFIX,cl3-cdn.origin-apple.com.akadns.net
+DOMAIN-SUFFIX,cl4-cdn.origin-apple.com.akadns.net
+DOMAIN-SUFFIX,cl5-cdn.origin-apple.com.akadns.net
+DOMAIN-SUFFIX,iphone-ld.origin-apple.com.akadns.net
+DOMAIN-SUFFIX,prod-support.apple-support.akadns.net
+DOMAIN-SUFFIX,updates-http.cdn-apple.com.akadns.net
+DOMAIN-SUFFIX,store.storeimages.apple.com.akadns.net
+DOMAIN-SUFFIX,support-china.apple-support.akadns.net
+DOMAIN-SUFFIX,gspe19-2-cn-ssl.ls-apple.com.akadns.net
+DOMAIN-SUFFIX,init-p01md-lb.push-apple.com.akadns.net
+DOMAIN-SUFFIX,init-p01st-lb.push-apple.com.akadns.net
+DOMAIN-SUFFIX,init-s01st-lb.push-apple.com.akadns.net
+DOMAIN-SUFFIX,stocks-sparkline-lb.apple.com.akadns.net
+DOMAIN-SUFFIX,cl2.apple.com.edgekey.net.globalredir.akadns.net
+DOMAIN-SUFFIX,www.apple.com.edgekey.net.globalredir.akadns.net
+DOMAIN-SUFFIX,store.apple.com.edgekey.net.globalredir.akadns.net
+DOMAIN-SUFFIX,images.apple.com.edgekey.net.globalredir.akadns.net
+DOMAIN-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net

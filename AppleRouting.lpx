@@ -1,0 +1,22 @@
+#!name = Apple TV 与 Music Replay 分流
+#!desc = Apple TV 播放走 Apple TV 策略，Apple Music Replay 和指定 Apple 服务直连。需在配置中已有名为 Apple TV 的策略组。仅包含分流规则。
+#!author = Giu-zhao
+#!homepage = https://github.com/Giu-zhao/Loon_plugin
+#!tag = Apple,分流
+#!date = 2026-12-07
+
+[Rule]
+# Apple TV playback
+DOMAIN,hls-amt.itunes.apple.com,Apple TV
+DOMAIN,hls.itunes.apple.com,Apple TV
+DOMAIN,np-edge.itunes.apple.com,Apple TV
+DOMAIN,play-edge.itunes.apple.com,Apple TV
+DOMAIN,tv.applemusic.com,Apple TV
+DOMAIN,uts-api.itunes.apple.com,Apple TV
+DOMAIN-SUFFIX,tv.apple.com,Apple TV
+
+# Apple Music Replay and Apple service exception
+DOMAIN,daf.xp.apple.com,DIRECT
+DOMAIN,carry.music.apple.com,DIRECT
+DOMAIN,music.apple.com,DIRECT
+DOMAIN,replay.music.apple.com,DIRECT

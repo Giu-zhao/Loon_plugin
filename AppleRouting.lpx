@@ -15,8 +15,21 @@ DOMAIN,tv.applemusic.com,Apple TV
 DOMAIN,uts-api.itunes.apple.com,Apple TV
 DOMAIN-SUFFIX,tv.apple.com,Apple TV
 
-# Apple Music Replay and Apple service exception
-DOMAIN,daf.xp.apple.com,DIRECT
-DOMAIN,carry.music.apple.com,DIRECT
-DOMAIN,music.apple.com,DIRECT
-DOMAIN,replay.music.apple.com,DIRECT
+# All other Apple services, including Music Replay, iCloud and App Store
+DOMAIN-SUFFIX,apple.com,DIRECT
+DOMAIN-SUFFIX,apple.com.cn,DIRECT
+DOMAIN-SUFFIX,apple.co,DIRECT
+DOMAIN-SUFFIX,icloud.com,DIRECT
+DOMAIN-SUFFIX,icloud.com.cn,DIRECT
+DOMAIN-SUFFIX,icloud-content.com,DIRECT
+DOMAIN-SUFFIX,itunes.com,DIRECT
+DOMAIN-SUFFIX,applemusic.com,DIRECT
+DOMAIN-SUFFIX,appstore.com,DIRECT
+DOMAIN-SUFFIX,appsto.re,DIRECT
+DOMAIN-SUFFIX,apple.news,DIRECT
+DOMAIN-SUFFIX,aaplimg.com,DIRECT
+DOMAIN-SUFFIX,apple-dns.net,DIRECT
+DOMAIN-SUFFIX,cdn-apple.com,DIRECT
+DOMAIN-SUFFIX,apple-mapkit.com,DIRECT
+DOMAIN-SUFFIX,apple-cloudkit.com,DIRECT
+DOMAIN-SUFFIX,me.com,DIRECT

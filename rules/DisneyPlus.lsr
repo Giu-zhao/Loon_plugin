@@ -1,0 +1,13 @@
+# Disney+ streaming, sign-in and delivery only.
+# Deliberately excludes Hulu, ESPN and shared third-party telemetry domains.
+DOMAIN-SUFFIX,disneyplus.com
+DOMAIN-SUFFIX,disney-plus.net
+DOMAIN-SUFFIX,disneystreaming.com
+DOMAIN-SUFFIX,streamingdisney.net
+DOMAIN-SUFFIX,dssott.com
+DOMAIN-SUFFIX,bamgrid.com
+DOMAIN-SUFFIX,bamtech.net
+DOMAIN-SUFFIX,disneyplus.bn5x.net
+DOMAIN,disneyplus.com.ssl.sc.omtrdc.net
+DOMAIN,cdn.registerdisney.go.com
+DOMAIN,mydisney.disney.com
